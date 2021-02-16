@@ -16,3 +16,7 @@
   } 
 ```
 3. Connect the project to a Netlify site and deploy
+
+### Gotchas
+
+If you edit the plugin inputs, remember to edit [`manifest.yml`](manifest.yml).

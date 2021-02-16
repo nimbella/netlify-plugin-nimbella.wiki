@@ -19,4 +19,4 @@
 
 ### Gotchas
 
-If you edit the plugin inputs, remember to edit [`manifest.yml`](manifest.yml).
+If you edit the plugin inputs, remember to edit [`manifest.yml`](../manifest.yml).

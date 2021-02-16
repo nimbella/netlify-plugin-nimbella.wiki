@@ -1,4 +1,4 @@
-To publish a new version of the plugin:
+### Publishing the plugin
 
 1. Update the version in package.json ([example](https://github.com/nimbella/netlify-plugin-nimbella/commit/a337de697c4ee8187ea84fa5f883bf6c86b7547e))
 2. Create a git tag

@@ -1,7 +1,8 @@
 ### Publishing the plugin
 
 1. Update the version in package.json ([example](https://github.com/nimbella/netlify-plugin-nimbella/commit/a337de697c4ee8187ea84fa5f883bf6c86b7547e))
-1. Create a git tag
+1. Create a tag: `git tag vm.n.p`
+1. Push tag: `git push [upstream]`
 1. Run `npm publish --dry-run` to test if things will go well
 1. `npm login`
 1. Run `npm publish`
